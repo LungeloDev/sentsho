@@ -1,0 +1,1 @@
+html{scroll-behavior:smooth}body{margin:0;background:#fff}body:has(#main-navigation.is-open){overflow:hidden}@media(min-width:641px){body:has(#main-navigation.is-open){overflow:auto}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
